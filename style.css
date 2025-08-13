@@ -1,0 +1,163 @@
+:root {
+    --bg-color: #f0f0f0;
+    --primary-color: #3498db;
+    --border-radius: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg-color);
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-wrapper {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 3/4;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Start Screen Styles */
+.start-screen {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.difficulty-box {
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+}
+
+.difficulty-box select {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+}
+
+.start-btn {
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    background: white;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}
+
+/* Game Screen Styles */
+.game-screen {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-bar {
+    background: #eee;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: var(--border-radius);
+    margin: 10px;
+}
+
+.game-area {
+    flex: 1;
+    padding: 2px;
+    position: relative;
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+    background: var(--bg-color);
+    border-radius: var(--border-radius);
+}
+
+/* D-Pad Controls */
+.controls-container {
+    padding: 2px;
+}
+
+.d-pad {
+    width: 250px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.middle-row {
+    display: flex;
+    gap: 50px;
+}
+
+.d-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    background: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Game Over Modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.play-again-btn {
+    padding: 15px 40px;
+    font-size: 20px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 500px) {
+    .game-wrapper {
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    .d-pad {
+        margin-bottom: 40px;
+    }
+}

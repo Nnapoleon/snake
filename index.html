@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Snake Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- Start Screen -->
+        <div id="startScreen" class="start-screen">
+            <h1>Snake Adventure</h1>
+            <div class="difficulty-box">
+                <select id="difficulty">
+                    <option value="medium" selected>Medium</option>
+                    <option value="easy">Easy</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+            <button id="startGame" class="start-btn">Start to play</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="game-screen hidden">
+            <div class="header-bar">
+                <button id="pauseBtn">Pause</button>
+                <div class="score-text">
+                    Score: <span id="scoreValue">0</span> | High Score: <span id="highScoreValue">0</span>
+                </div>
+            </div>
+
+            <div class="game-area">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+            
+            <div class="controls-container">
+                <div class="d-pad">
+                    <button id="upBtn" class="d-btn up">⬆</button>
+                    <div class="middle-row">
+                        <button id="leftBtn" class="d-btn left">⬅</button>
+                        <button id="rightBtn" class="d-btn right">➡</button>
+                    </div>
+                    <button id="downBtn" class="d-btn down">⬇</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOverModal" class="modal hidden">
+            <div class="modal-content">
+                <button id="playAgainBtn" class="play-again-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
